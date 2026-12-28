@@ -1,0 +1,18 @@
+Copyright (c) 2026 the owner of the Sutra website. All rights reserved.
+
+This repository, including its source code, text, images, design and
+documentation, is proprietary and confidential. No licence or other right is
+granted. No part of it may be used, copied, modified, merged, published,
+distributed, sublicensed or sold without the prior written permission of the
+copyright owner.
+
+Third-party software and fonts are not covered by this notice. They remain
+under their own licences:
+
+- Inter, Noto Serif and Crimson Text: SIL Open Font License 1.1. The full
+  texts are in the licenses folder.
+- npm packages listed in package-lock.json: the licence stated in each package.
+
+THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. IN NO EVENT SHALL THE COPYRIGHT OWNER BE LIABLE FOR ANY CLAIM,
+DAMAGES OR OTHER LIABILITY ARISING FROM ITS USE.

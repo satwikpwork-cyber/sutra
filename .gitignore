@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.vercel/
+next-env.d.ts
+*.log
+.DS_Store
+
+# Keys and passwords
+.env
+.env.*
+!.env.example

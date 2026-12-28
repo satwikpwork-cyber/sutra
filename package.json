@@ -1,0 +1,24 @@
+{
+  "name": "sutra-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "check": "node scripts/check-setup.mjs",
+    "prebuild": "node scripts/check-setup.mjs",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test",
+    "set-repo": "node scripts/set-repo.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
